@@ -4,6 +4,7 @@ Sleeping bags are blocks that act almost just like vanilla Minecraft beds. You c
 # Recipe
 The recipe for sleeping bags is simply three pieces of matching color wool in a straight line.
 ![](https://i.imgur.com/5UaXt3W.gif)
+
 You can also dye a regular White Sleeping Bag into any of the other colors!
 ![](https://i.imgur.com/Y5yNuuq.gif)
 
