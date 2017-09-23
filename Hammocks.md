@@ -10,6 +10,7 @@ You can also dye a regular White Hammock Cloth into any of the other colors!
 
 ![](https://i.imgur.com/aEQVC5L.gif)
 
+<a id="building"></a>
 # Building a Hammock
 In order to build a hammock, you need a piece of hammock cloth. The recipe for one is illustrated above. You will also need two sets of [Rope and Nail](https://github.com/TheIllusiveC4/Comforts/wiki/Rope-and-Nail). Now, you need to find two wood log blocks that are exactly four blocks apart. They must be wood log blocks, no other blocks will work (but any type of wood log block should work).
 
