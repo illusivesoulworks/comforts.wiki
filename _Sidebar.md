@@ -1,5 +1,5 @@
 ### [Home](https://github.com/TheIllusiveC4/Comforts/wiki)
 ### Features
 **Items and Blocks**
-* [Sleeping Bags](https://github.com/TheIllusiveC4/CorpseComplex/wiki/SleepingBags)
-* [Hammocks](https://github.com/TheIllusiveC4/CorpseComplex/wiki/Hammocks)
+* [Sleeping Bags](https://github.com/TheIllusiveC4/Comforts/wiki/Sleeping-Bags)
+* [Hammocks](https://github.com/TheIllusiveC4/Comforts/wiki/Hammocks)
