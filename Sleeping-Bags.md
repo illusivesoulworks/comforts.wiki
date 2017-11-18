@@ -4,12 +4,16 @@ Sleeping bags are blocks that act almost just like vanilla Minecraft beds. You c
 # Recipe
 The recipe for sleeping bags is simply three pieces of matching color wool in a straight line.
 
-![](https://i.imgur.com/5UaXt3W.gif)
+![](https://i.imgur.com/XuvhkEw.gif)
 
 You can also dye a regular White Sleeping Bag into any of the other colors!
 
-![](https://i.imgur.com/Y5yNuuq.gif)
+![](https://i.imgur.com/Swms44J.gif)
 
 # Configuration Options
 ### Auto Pick-Up Sleeping Bag
 Set to true to automatically attempt to pick up the sleeping bag after sleeping. This will remove the sleeping bag block from the world and place it in the next available slot in your inventory. If your inventory is full, the item will spawn in the world for you to pick up.
+### Auto-Use Sleeping Bag
+Set to true to automatically attempt to use the sleeping bag when selected. This will check for all the usual sleep requirements and also check for space necessary to place the sleeping bag. You can still place the sleeping bag normally by sneak right-clicking instead.
+### Insulated Sleeping Bags
+This is a Tough as Nails compatibility feature. Set to true to increase player temperature after waking up from sleeping bags. This will only activate if the player temperature is below normal. Every 1000 ticks slept will increase player temperature by 1, up to a maximum increase of 5, up to a maximum total of 10 (normal).
