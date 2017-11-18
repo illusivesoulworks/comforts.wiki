@@ -1,1 +1,3 @@
-Welcome to the Comforts wiki!
+Comforts is a mod that adds sleeping bags and hammocks to Minecraft. These items can be used just like beds except they do not set a player's spawn point on use, safely preserving a player's spawn point at their home base. Just like beds, they also come in 16 different colors! The difference is that sleeping bags can be stacked and are more convenient to use on adventures and hammocks can only be used during the daytime instead of at night.
+
+[Available now on CurseForge](https://minecraft.curseforge.com/projects/comforts)
