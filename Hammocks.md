@@ -4,15 +4,15 @@ Hammocks are simple multi-block structures that act similarly to vanilla Minecra
 # Recipe
 The recipe for the hammock cloth is simply a piece of colored wool in the center, sticks to the top and bottom, and the rest of the slots are strings.
 
-![](https://i.imgur.com/hsMnezf.gif)
+![](https://i.imgur.com/UzFmh8S.gif)
 
 You can also dye a regular White Hammock Cloth into any of the other colors!
 
-![](https://i.imgur.com/aEQVC5L.gif)
+![](https://i.imgur.com/KaFHstQ.gif)
 
 <a id="building"></a>
 # Building a Hammock
-In order to build a hammock, you need a piece of hammock cloth. The recipe for one is illustrated above. You will also need two sets of [Rope and Nail](https://github.com/TheIllusiveC4/Comforts/wiki/Rope-and-Nail). Now, you need to find two wood log blocks that are exactly four blocks apart. They must be wood log blocks, no other blocks will work (but any type of wood log block should work).
+In order to build a hammock, you need a piece of hammock cloth. The recipe for one is illustrated above. You will also need two sets of [Rope and Nail](https://github.com/TheIllusiveC4/Comforts/wiki/Rope-and-Nail). Now, you need to find two wood log or wood plank blocks that are exactly four blocks apart. They must be wood log or wood plank blocks, no other blocks will work (but any type of wood log or wood plank block should work).
 
 ![](https://i.imgur.com/bexFmeG.png)
 
