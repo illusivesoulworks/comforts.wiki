@@ -16,7 +16,7 @@ Set to true to enable sitting in hammocks. This will become the new default beha
 
 <a id="building"></a>
 # Building a Hammock
-In order to build a hammock, you need a piece of hammock cloth. The recipe for one is illustrated above. You will also need two sets of [Rope and Nail](https://github.com/TheIllusiveC4/Comforts/wiki/Rope-and-Nail). Now, you need to find two wood log or wood plank blocks that are exactly four blocks apart. They must be wood log or wood plank blocks, no other blocks will work (but any type of wood log or wood plank block should work).
+In order to build a hammock, you need a piece of hammock cloth. The recipe for one is illustrated above. You will also need two sets of [Rope and Nail](https://github.com/TheIllusiveC4/Comforts/wiki/Rope-and-Nail). Now, you need to find some blocks that are exactly four spaces apart. (Legacy Note: versions older than 1.1.0.3 will require these blocks to be wooden planks or wooden logs)
 
 ![](https://i.imgur.com/bexFmeG.png)
 
